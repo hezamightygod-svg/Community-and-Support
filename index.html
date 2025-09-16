@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Impact & Giving Stats</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <svg width="48" height="48" viewBox="0 0 48 48">
+                    <circle cx="24" cy="24" r="24" fill="#F5C542"/>
+                    <path d="M24 12 L30 24 L18 24 Z" fill="#0B1F44"/>
+                </svg>
+            </div>
+            <div class="title-section">
+                <h1>Yahousha Name</h1>
+                <h2>Community Impact & Giving Stats</h2>
+            </div>
+        </header>
+
+        <!-- Impact Stats Cards -->
+        <section class="stats-cards">
+            <div class="card">
+                <h3>Total Donations</h3>
+                <p class="stat">$12,500</p>
+            </div>
+            <div class="card">
+                <h3>Meals Donated</h3>
+                <p class="stat">2,450</p>
+            </div>
+            <div class="card">
+                <h3>CO₂ Saved (kg)</h3>
+                <p class="stat">1,200</p>
+            </div>
+        </section>
+
+        <!-- Bar Chart -->
+        <section class="chart-section">
+            <h3>Giving Over Time</h3>
+            <div class="chart-container">
+                <canvas id="givingChart" width="400" height="200"></canvas>
+            </div>
+        </section>
+
+        <!-- Community Stories -->
+        <section class="stories-section">
+            <h3>Share Your Community Story</h3>
+            <input type="text" id="storyInput" placeholder="Enter your testimony or story...">
+            <button id="submitStory">Submit Story</button>
+            <div id="storiesList"></div>
+        </section>
+
+        <!-- Business Processes -->
+        <section class="processes-section">
+            <h3>Business Processes</h3>
+            <details>
+                <summary>Data Collection</summary>
+                <ul>
+                    <li>Track donation amounts (percentage of revenue, fixed contributions, or rider opt-ins).</li>
+                    <li>Log community service rides (e.g., free rides, discounted trips).</li>
+                    <li>Measure eco-impact such as CO₂ saved through carpools and green initiatives.</li>
+                    <li>Store all data securely in a cloud database with user/account linkage.</li>
+                </ul>
+            </details>
+            <details>
+                <summary>Data Aggregation & Impact Stats</summary>
+                <ul>
+                    <li>Aggregate totals across weekly, monthly, and lifetime impact.</li>
+                    <li>Calculate meals donated, funds given, CO₂ reduced, and rides sponsored.</li>
+                    <li>Generate visual insights (charts, dashboards, summary metrics) for riders and admins.</li>
+                </ul>
+            </details>
+            <details>
+                <summary>Transparency Ledger (Optional)</summary>
+                <ul>
+                    <li>Maintain a public or semi-public ledger of giving activities.</li>
+                    <li>Record transaction details such as donation amount, recipient, and timestamp.</li>
+                    <li>Provide verifiable documents/receipts from partnered nonprofits.</li>
+                    <li>Secure hosting with restricted public access to sensitive details.</li>
+                </ul>
+            </details>
+            <details>
+                <summary>Community Story Submission</summary>
+                <ul>
+                    <li>Allow users to submit testimonies or stories of blessings given or received.</li>
+                    <li>Apply moderation (manual or AI-assisted) to filter inappropriate or false entries.</li>
+                    <li>Publish approved testimonies to a community board or feed.</li>
+                    <li>Encourage positive engagement and Kingdom-centered sharing.</li>
+                </ul>
+            </details>
+        </section>
+
+        <!-- AI Agents -->
+        <section class="ai-section">
+            <h3>Required AI Agents</h3>
+            <details>
+                <summary>Transparency Analyzer</summary>
+                <p>Summarizes giving records into easy-to-understand insights. Ensures clarity and trust in reporting.</p>
+            </details>
+            <details>
+                <summary>Impact Estimator</summary>
+                <p>Calculates social and environmental benefits (meals donated, CO₂ saved). Projects future impact trends based on current activity.</p>
+            </details>
+            <details>
+                <summary>Story Sentiment & Moderation Agent</summary>
+                <p>Screens community testimonies for harmful or inappropriate content. Ensures stories remain uplifting and edifying.</p>
+            </details>
+            <details>
+                <summary>Community Feedback Analyzer</summary>
+                <p>Groups and analyzes user ideas for future initiatives. Identifies recurring themes to guide Kingdom-driven improvements.</p>
+            </details>
+            <details>
+                <summary>Fraud Detection Bot</summary>
+                <p>Detects false, duplicate, or spam entries in donations or testimonies. Flags suspicious activities for admin review.</p>
+            </details>
+            <details>
+                <summary>(Optional) Text-to-Voice Agent</summary>
+                <p>Converts testimonies into audio format for accessibility and encouragement.</p>
+            </details>
+        </section>
+
+        <!-- Security & Privacy -->
+        <section class="security-section">
+            <h3>Security & Privacy Considerations</h3>
+            <ul>
+                <li>Encrypt all user and donation data in transit (TLS) and at rest (AES-256).</li>
+                <li>Use secure authentication (e.g., JWT, OAuth2, or Firebase Auth).</li>
+                <li>Apply role-based access control to ensure only authorized staff manage data.</li>
+                <li>Ensure compliance with local data protection laws (GDPR, CCPA, etc.).</li>
+            </ul>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>"All glory, wisdom, and strength belong to Yahousha Ha Mashiach, the Risen King. May this Community Impact & Giving Stats system shine light on generosity, encourage testimony, and glorify His Kingdom."</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
